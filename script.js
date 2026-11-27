@@ -90,6 +90,8 @@ const SLIDESHOW_IMAGES = [
   ...(IS_SEXTA ? ['https://i.postimg.cc/hv7CQgNP/sexta.jpg'] : []),
   'https://i.postimg.cc/wTgSLM5y/mais-longe-(1).png',
   'https://i.postimg.cc/y8FFfmcP/atendimento.png',
+  'https://timer-backend.carreira.group/v1/files/2e4a8ce5-9ae2-4962-aecf-11ee8c753a5a.jpeg',
+  'https://timer-backend.carreira.group/v1/files/79b864ba-4eee-46fc-a74b-0ab3e3aa3fef.jpeg',
   'https://timer-backend.carreira.group/v1/files/10e3acbd-c20a-406d-baaf-e5eb1cb3fed1.jpeg',
   'https://timer-backend.carreira.group/v1/files/7e70147d-80fa-457f-8c42-8dfc29fdafda.jpeg',
   'https://timer-backend.carreira.group/v1/files/78adfa78-55dd-4448-a42f-744c4f5ab6a4.jpeg',
